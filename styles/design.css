@@ -1,0 +1,266 @@
+body{
+    max-width: 1320px;
+    margin-left: 140px;
+    margin-right: 140px;
+}
+.merriweather {
+  font-family: "Merriweather", serif;
+  font-optical-sizing: auto;
+  font-weight: weight;
+  font-style: normal;
+  font-variation-settings:
+    "wdth" 100;
+}
+.img-container{
+   
+   background-image: url("/images/Banner\ Image.png") ;
+   height: 600px;
+   width: 1320px;
+   margin: 40px auto;
+    
+}
+.image{
+    background-color: rgba(7, 2, 17, 0.6058);
+}
+.text{
+
+    text-shadow: 2px 2px rgba(7, 2, 17, 1);
+    color: #FFFFFF;
+    text-align: center;
+    padding: 177px;
+    font-weight: bolder;
+    padding: 177px 344px;
+    
+    
+}
+.text-up{
+
+font-size: 32px;
+color: #FFFFFF;
+margin-bottom: 0px;
+margin-top: 0px;
+    
+}
+.text-down{
+  
+font-size: 72px;
+color: #FFFFFF;
+margin-top: 20px;
+    
+}
+.red-text{
+          font-size: 88px ;
+          color: #FF0000;
+          margin: 120px auto 0px;
+         
+          
+
+}
+.red-texts{
+    text-align: center;
+    margin:120;
+}
+
+
+
+
+.img2-container{
+   background-color:rgba(7, 2, 17, 0.6058);
+   background-image: url("/images/Vectorrr.png");
+
+   height: 600px;
+   width: 1320px;
+   margin: 120px auto;
+    
+}
+
+.text2{
+
+    text-shadow: 2px 2px rgba(7, 2, 17, 1);
+    color: #FFFFFF;
+    text-align:left ;
+   padding: 126px 0px 0px 126px;
+    font-weight: bolder;
+       
+    
+}
+.img2-container{
+    display: flex;
+}
+.text2-up{
+
+font-size: 64px;
+color: #FFFFFF;
+margin-bottom: 0px;
+margin-top: 0px;
+    
+}
+.text2-down{
+  
+font-size: 18px;
+color: #FFFFFF;
+margin-top: 20px;
+height: 60px;
+width: 697px;
+color: rgba(255, 255, 255, 0.8);
+    
+}
+.text2-down-down{
+  
+font-size: 20px;
+color: #FFFFFF;
+margin-top: 20px;
+    
+}
+
+.light-pink{
+    border: 0px solid black;
+    border-radius: 8px;
+    height: 400px;
+    width: 1320px;
+    background-color:  rgba(255, 0, 0, 0.1);
+    font: weight 400px;
+    font-size: 32px;
+    text-align: center;
+    padding-top: 50px;
+    padding: 120px auto;
+    margin: 120px auto;
+    
+
+}
+.pink{
+    color: rgba(255, 0, 0, 1);
+}
+.btn{
+    
+    color: #FFFFFF;
+    height: 56px;
+    width: 167px;
+    border: none;
+     border-radius: 10px;
+    background-color: #FF0000;
+   padding: 16px 32px;
+    text-decoration: none;
+    text-align: center;
+    display: inline-block;
+    font-size: 20px;
+}
+
+.parent-container{
+    display: flex;
+    gap: 50px;
+    justify-content: space-between;
+    border: 1px color(srgb red green blue);
+    max-width: 1200px;
+    padding: 120px ;
+    margin:140px auto;
+    
+}
+.sub-container1{
+    width: 393px; 
+    text-align: left;
+   padding: 0px;
+   padding-top: 30px;
+   margin-bottom: 0px;
+   
+}
+.sub-container2{
+    height: 365px;
+    border: 6px solid red;
+    
+    border-radius: 50%;
+   padding: 40px;
+}
+.sub-container3{
+    width: 300px;
+    text-align: center;
+}
+.sub-container1 p{
+    margin: 10px;
+}
+.sub-container3 p{
+    margin: 10px;
+}
+.sale-container{
+    text-align: center;
+    
+    padding: 120px ;
+    margin:140px auto;
+}
+.sale-container p{
+    margin: 16px;
+
+}
+.discount-container{
+ display: flex;
+justify-content: space-evenly;
+  background-image: url("/images/Rectangle\ 2.png") ;
+  background-repeat: no-repeat;
+  background-position-y: bottom;
+  margin-top: 64px;
+
+}
+.discount-container img{
+ height: 578px;
+    width: 675px;
+}
+.product-img p{
+   margin: 16px ;
+}
+.only-img1,.only-img2{
+    display: flex;
+    gap: 24px 24px;
+    margin-bottom: 24px;
+}
+.form-box {
+  height: 72px;
+  width: 348px;
+  padding: 0 60px;
+  border: 1px solid #ccc;
+  border-right: none;
+  border-radius: 50px 0 0 50px;
+  font-size: 18px;
+}
+
+.form-box2 {
+  height: 72px;
+  width: 248px;
+  border-radius: 0 50px 50px 0px ;
+  background-color: #FF0000;
+  color: white;
+  border: 1px solid #ccc;
+  border-left: none;
+  font-size: 20px;
+  cursor: pointer;
+}
+
+.box-container11 {
+  display: flex;
+  justify-content: center;
+  margin: 20px;
+  
+}
+.big-box{
+    margin-top: 120px;
+    text-align: center;
+    background-color: rgba(255, 0, 0, 0.05);
+    padding: 40px;
+
+}
+.big-box p{
+    margin: 22px;
+}
+.foot-text{
+    display: flex;
+    justify-content: space-between;
+background-color: black;
+font-size: 24px;
+color: #FFFFFF;
+margin-top: 120px;
+padding: 120px 140px 0 140px;
+
+}
+.foot-text p{
+    color: #FFFFFF;
+    font-size: 24px;
+}
