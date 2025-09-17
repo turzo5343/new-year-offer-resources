@@ -13,7 +13,7 @@ body{
 }
 .img-container{
    
-   background-image: url("/images/Banner\ Image.png") ;
+   background-image: url("../images/Banner\ Image.png") ;
    height: 600px;
    width: 1320px;
    margin: 40px auto;
@@ -66,7 +66,7 @@ margin-top: 20px;
 
 .img2-container{
    background-color:rgba(7, 2, 17, 0.6058);
-   background-image: url("/images/Vectorrr.png");
+   background-image: url("../images/Vectorrr.png");
 
    height: 600px;
    width: 1320px;
@@ -194,7 +194,7 @@ margin-top: 20px;
 .discount-container{
  display: flex;
 justify-content: space-evenly;
-  background-image: url("/images/Rectangle\ 2.png") ;
+  background-image: url("../images/Rectangle\ 2.png") ;
   background-repeat: no-repeat;
   background-position-y: bottom;
   margin-top: 64px;
